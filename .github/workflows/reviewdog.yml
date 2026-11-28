@@ -1,5 +1,7 @@
 name: reviewdog
-on: [pull_request]
+on:
+  workflow_dispatch:
+  "pull_request":
 jobs:
   golangci-lint:
     name: runner / suggester / golangci-lint
